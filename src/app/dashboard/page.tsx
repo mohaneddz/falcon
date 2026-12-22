@@ -140,7 +140,7 @@ export default function DashboardPage() {
           <AlertTriangle className="h-4 w-4" />
           <AlertDescription className="flex items-center justify-between">
             <span>
-              {stats.activeEmergencies} active emergency{stats.activeEmergencies > 1 ? 'ies' : ''} requiring attention!
+              {stats.activeEmergencies} active {stats.activeEmergencies > 1 ? 'emergencies' : 'emergency'} requiring attention!
             </span>
             <Link href="/dashboard/emergencies">
               <Button variant="outline" size="sm" className="ml-4">
